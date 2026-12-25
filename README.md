@@ -65,6 +65,7 @@ go build -o privacy-gateway.exe ./cmd/gateway
 ```
 
 See [CLI reference](docs/CLI_REFERENCE.md) for details.
+See [Threat model](docs/THREAT_MODEL.md) for known risks and gaps.
 
 ## Tests
 
